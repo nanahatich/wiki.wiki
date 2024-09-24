@@ -48,6 +48,18 @@ $ git config --global user.email <Githubに登録したメールアドレス>
 (追記予定)  
 
 
+# Githubの用語解説
+
+- pull/プルリク
+- push
+- merge
+- commit
+- clone
+- repository
+- branch
+
+[ここ](https://qiita.com/shinshingodmt/items/637cf9e5c6660509c460)見とくのが丸いかもしれん
+
 
 # Github Educationについて
 学校のメールアドレスをを自分のアカウントに追加したうえで学生証の写真を送るといろんな恩恵を受けられる！(専用プログラムとか、github pro同等の機能を使えるなど)  
