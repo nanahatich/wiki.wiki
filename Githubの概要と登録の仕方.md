@@ -45,6 +45,7 @@ $ git config --global user.email <Githubに登録したメールアドレス>
 
 
 # Visual Studioとの連携について
+(まだやらなくていいよ)  
 Visual Studioを開き、上のメニューバーにあるGitからリポジトリのクローンを押してください。  
 押すと2つ入力する場所があります。  
 上のurlを入れる欄は`https://github.com/2024HEWtemp/main.git`を入力してください。(他のリポジトリの内容をコピーしたい場合は該当するリポジトリを開き、codeの部分を押し、上に出てくるurlを入力してください)  
