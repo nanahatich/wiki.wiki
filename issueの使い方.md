@@ -27,4 +27,6 @@
 - Assigneesは担当者を決めれます。Labelsはissueを仕分けする際に便利です(今後活用します)
 
 ## 更に詳しい使い方(今後GitHubで色々やりたいと思ってる人向け)
-後で追記します  
+デフォルト状態だと自由記述のissueフォームしか使えません。そのためissue templateというものを使うことで指定したフォーマットの中で入力させることができます。  
+公式から[リファレンス](https://docs.github.com/ja/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)が出ているのでここを参考にするとよいでしょう。  
+きちんと作成できると上の画像のように、指定された書式で入力してもらうことができます。  
