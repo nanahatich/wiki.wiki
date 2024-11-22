@@ -47,7 +47,7 @@ issueなどのステータスを確認できるもの
 ちなみに`#`を入れるとissueのタイトルが出てくるので番号を暗記する必要はないです。  
   
 連携しているとこのようにissueのところにコミットしたメッセージが自動で送信されます。便利。  
-<img src="https://github.com/user-attachments/assets/46d53751-54ca-46c8-bc69-d1a1ebe8cb61" width="50%">  
+<img src="https://github.com/user-attachments/assets/46d53751-54ca-46c8-bc69-d1a1ebe8cb61" width="75%">  
 
 
 ## 更に詳しい使い方(今後GitHubで色々やりたいと思ってる人向け)
