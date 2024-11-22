@@ -5,7 +5,7 @@
 この場所ではそれ以外のGitHubのあれこれに付いて説明します。  
 かなり雑目に解説してるので、詳しいことは調べてもらうか聞くかしてください。  
 一部項目に関しては別で記事作ってます。横のPagesから見てね。  
-### 項目
+### 別で解説している項目
 - [ブランチについて](https://github.com/nanahatich/wiki/wiki/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%AE%E3%81%82%E3%82%8C%E3%81%93%E3%82%8C)
 - [issueについて](https://github.com/nanahatich/wiki/wiki/issue%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
