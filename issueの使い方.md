@@ -20,11 +20,25 @@
 
 ## issueを書く場所
 アイデア用: [ここ](https://github.com/nanahatich/idea/issues)  
-バグ報告など: まだ  
+バグ報告など: [ここ](https://github.com/nanahatich/LineRunner/issues)   
 
 ## 少し詳しい使い方
-- issueを見るときはnew issueを押したときの画面で既に立てられたものが見れます。また、該当箇所でテキストチャットすることが可能です。
-- Assigneesは担当者を決めれます。Labelsはissueを仕分けする際に便利です(今後活用します)
+- issueを見るときはnew issueを押したときの画面で既に立てられたものが見れます。また、該当箇所でテキストチャットすることが可能です。  
+- issueの右側にある下記の画像部分ではフィルタリングに便利な機能がついています。  
+<img src="https://github.com/user-attachments/assets/dc6a4485-8e46-4ddc-bfb4-43957b90ed67" width="30%">  
+  
+上から順に  
+- 担当者  
+作成する人を割り当て  
+- ラベル  
+issueを項目ごとに仕分け  
+- プロジェクト  
+issueなどのステータスを確認できるもの  
+
+です。  
+ちなみにプロジェクトを使うと下記のようにタスクの見える化が進みます。便利。  
+<img src="https://github.com/user-attachments/assets/5f87016c-80d2-4acb-ba30-2eb3e4750b12" width="80%">  
+
 
 ## 更に詳しい使い方(今後GitHubで色々やりたいと思ってる人向け)
 デフォルト状態だと自由記述のissueフォームしか使えません。そのためissue templateというものを使うことで指定したフォーマットの中で入力させることができます。  
