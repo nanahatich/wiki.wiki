@@ -43,4 +43,4 @@ issueなどのステータスを確認できるもの
 ## 更に詳しい使い方(今後GitHubで色々やりたいと思ってる人向け)
 デフォルト状態だと自由記述のissueフォームしか使えません。そのためissue templateというものを使うことで指定したフォーマットの中で入力させることができます。  
 公式から[リファレンス](https://docs.github.com/ja/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)が出ているのでここを参考にするとよいでしょう。  
-きちんと作成できると上の画像のように、指定された書式で入力してもらうことができます。  
+きちんと作成できると上部にあった画像のように、指定された書式で入力してもらうことができます。  
