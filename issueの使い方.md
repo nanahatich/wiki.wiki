@@ -39,6 +39,16 @@ issueなどのステータスを確認できるもの
 ちなみにプロジェクトを使うと下記のようにタスクの見える化が進みます。便利。  
 <img src="https://github.com/user-attachments/assets/5f87016c-80d2-4acb-ba30-2eb3e4750b12" width="80%">  
 
+## コミットメッセージとissueを紐づける
+
+<img src="https://github.com/user-attachments/assets/85b57d71-9b47-4151-b242-b4fcae0e9146" width="35%">  
+
+画像のように、コミット時に書くメッセージに`#`の後にissueの番号を書くとissueと連携できます。  
+ちなみに`#`を入れるとissueのタイトルが出てくるので番号を暗記する必要はないです。  
+  
+連携しているとこのようにissueのところにコミットしたメッセージが自動で送信されます。便利。  
+<img src="https://github.com/user-attachments/assets/46d53751-54ca-46c8-bc69-d1a1ebe8cb61" width="50%">  
+
 
 ## 更に詳しい使い方(今後GitHubで色々やりたいと思ってる人向け)
 デフォルト状態だと自由記述のissueフォームしか使えません。そのためissue templateというものを使うことで指定したフォーマットの中で入力させることができます。  
