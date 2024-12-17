@@ -65,7 +65,7 @@ Nintendo Switchのコントローラー規格はDirectInputを使用している
 [プロコンの仕様説明(英語)](https://www.pcgamingwiki.com/wiki/Controller:Nintendo_Switch_Pro_Controller)  
 プロコンのあれこれが書いてあったよ。入力形式とか規格とか仕様とか。  
 [BetterJoy](https://github.com/Davidobot/BetterJoy)  
-スイッチの入力をXInputに変換できるらしい。けどよくわからんかった。アプリ起動したのはいいけど組み込めるのかがよーわからん。  
+スイッチの入力をXInputに変換できるらしい。けどよくわからんかった。試行錯誤が足りてないだけかも。  
 [DS4Windows](https://github.com/Ryochan7/DS4Windows)  
 説明しているサイトの最有力候補がこれらしい。  
 public archive化したのでこれ以上のサポートはないが。  
