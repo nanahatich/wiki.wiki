@@ -28,6 +28,7 @@
 結論: 両方作ったほうが多分いい。  
 というか、XInputの方が簡単なのでまあなんとかなる。  
 ちなみにコントローラーの初期化周りはまだ詰めれてないのでそのあたりはDirectInputも試行錯誤の余地あり。  
+賞味展示するだけならコントローラーの数が足りるならそれでええ。  
 
 ## 一点大事なところ
 Nintendo Switchのコントローラー規格はDirectInputを使用しているようなのですが、デフォルトだとスイッチで使う出力モード(?)になっているらしく、DirectInputでデータを取ったとしても正常に動作していません[参考](https://www.reddit.com/r/Controller/comments/122s6k8/im_having_an_issue_when_using_a_nintendo_switch/)  
