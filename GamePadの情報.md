@@ -32,7 +32,7 @@
 
 ## 一点大事なところ
 Nintendo Switchのコントローラー規格はDirectInputを使用しているようなのですが、デフォルトだとスイッチで使う出力モード(?)になっているらしく、DirectInputでデータを取ったとしても正常に動作していません[参考](https://www.reddit.com/r/Controller/comments/122s6k8/im_having_an_issue_when_using_a_nintendo_switch/)  
-実際に、DirectXが出しているサンプルに対しコントローラーをつなげると入力がおかしくなっていることがわかると思います。  
+実際に、[DirectXが出しているサンプル](https://github.com/walbourn/directx-sdk-samples/tree/main/DirectInput/Joystick)に対しコントローラーをつなげると入力がおかしくなっていることがわかると思います。  
 このモードを変更する理由が調べてもよくわからなかったため別途対策を取る必要があります。  
 そのため、Switchのコントローラー(プロコン、ジョイコン)を使う場合は基本的に入力を読み取れるように変えてあげる外部ツールが必要になってくるわけです。  
 下記のサイト群に乗せておくので参考にしてみてね。  
@@ -46,7 +46,7 @@ Nintendo Switchのコントローラー規格はDirectInputを使用している
 [初期化、入力部](https://yttm-work.jp/directx/directx_0024.html)  
 [入力情報を使う](https://yttm-work.jp/directx/directx_0027.html)  
 ちなみに上2つのサイトに張ってあるサンプルはDirectXのverが低い関係でそのまま使えないので気をつけてね。  
-[公式SDK(サンプル](https://github.com/walbourn/directx-sdk-samples/tree/main/DirectInput/Joystick)  
+[公式SDK(サンプル)](https://github.com/walbourn/directx-sdk-samples/tree/main/DirectInput/Joystick)  
 [DirectInput公式ドキュメント(英語)](https://learn.microsoft.com/ja-jp/previous-versions/windows/desktop/ee416842(v=vs.85))  
 [公式ドキュメント(DirectInputのフロー)](https://learn.microsoft.com/ja-jp/previous-versions/windows/desktop/ee418998(v=vs.85))  
 [公式ドキュメント(DirectInputで取れるデータの種類)](https://learn.microsoft.com/ja-jp/previous-versions/windows/desktop/ee416627(v=vs.85))  
