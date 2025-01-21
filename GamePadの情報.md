@@ -58,6 +58,7 @@ Nintendo Switchのコントローラー規格はDirectInputを使用している
 ## XInput
 [公式ドキュメント(XInputの概要)](https://learn.microsoft.com/ja-jp/windows/win32/xinput/getting-started-with-xinput)  
 調べたらなんか出てくると思う。そんな調べてなかった。  
+[ちょっと細かい説明(英語](https://katyscode.wordpress.com/2013/08/30/xinput-tutorial-part-1-adding-gamepad-support-to-your-windows-game/)  
 
 ## Switchコントローラーを入力形式に対応させる
 [詳しく説明してるサイト](https://bakkyalo.hatenablog.jp/entry/2022/03/07/123103)  
