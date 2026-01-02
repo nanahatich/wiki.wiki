@@ -88,6 +88,10 @@ $ git config --global user.email <Githubに登録したメールアドレス>
 リモートリポジトリにデータをアップロードすることになるので、結果的にバックアップにもつながる。  
 
 ## 参考文献
+#### 一連の流れ
+[その1(こっちのほうがわかりやすいかも)](https://speakerdeck.com/mickey_kubo/githubru-men)  
+[その2](https://qiita.com/renesisu727/items/248cb9468a402c622003)  
+#### 用語系
 [ここ](https://qiita.com/shinshingodmt/items/637cf9e5c6660509c460)  
 
 
