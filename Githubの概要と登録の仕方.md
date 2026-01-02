@@ -33,6 +33,7 @@ git bashを開いたら
 $ git --version
 ```
 を実行して、gitがダウンロードされているかどうかを確認してください。  
+**(あ、gitbashはペーストできないんでコピペできません)**  
 ダウンロードできていることが確認できたら
 ```
 $ git config --global user.name <GitHubに登録したユーザー名>
